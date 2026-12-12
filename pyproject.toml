@@ -1,0 +1,18 @@
+[project]
+name = "brookhaven-trainer"
+version = "0.3.0"
+description = "Sample preset printer for Brookhaven"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+brookhaven-trainer = "brookhaven_trainer.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 7yr6-6628
+# svweta
